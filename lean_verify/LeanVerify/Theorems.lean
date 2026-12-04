@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms logicx_reentrancy_blocked
+#print axioms logicx_underpaid_rejected
+#print axioms logicx_zero_owner_rejected
+#print axioms logicx_mint_preserves_cap
+#print axioms logicx_mint_conserves_supply_diff
+end LeanVerify
